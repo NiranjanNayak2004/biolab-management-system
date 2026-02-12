@@ -1,0 +1,60 @@
+.print-wrapper {
+  padding: 30px;
+}
+
+.report {
+  background: white;
+  color: black;
+  padding: 40px;
+  max-width: 800px;
+  margin: auto;
+  font-family: Arial;
+}
+
+.report h1 {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.report h3 {
+  text-align: center;
+  margin-top: 0;
+}
+
+.patient-info p {
+  margin: 5px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: center;
+}
+
+.signature {
+  margin-top: 40px;
+  text-align: right;
+}
+
+.print-buttons {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.print-buttons button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+@media print {
+  .print-buttons {
+    display: none;
+  }
+}
